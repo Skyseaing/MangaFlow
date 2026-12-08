@@ -1,0 +1,13 @@
+﻿node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+.env
+models/
+data/*
+!data/.gitkeep
+shots/
+logs/
+*.log
+.DS_Store

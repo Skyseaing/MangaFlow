@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Comic PDF Packer",
+  "version": "1.0.0",
+  "description": "提取当前网页的漫画图片，一键打包成 PDF，可直接拖进漫画汉化器。",
+  "permissions": ["activeTab", "scripting", "downloads"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "漫画打包 PDF"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
